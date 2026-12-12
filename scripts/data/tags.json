@@ -941,6 +941,11 @@
       "minecraft:slime_ball"
     ]
   },
+  "frostbite_preferred_weapons": {
+    "values": [
+      "minecraft:ice_ball"
+    ]
+  },
   "furnace_fuel_bottom_takeable": {
     "values": [
       "minecraft:water_bucket",
@@ -1113,12 +1118,31 @@
       "minecraft:iron_ingot"
     ]
   },
+  "jukebox_containers": {
+    "values": [
+      "minecraft:chest",
+      "minecraft:trapped_chest",
+      "minecraft:copper_chest",
+      "minecraft:exposed_copper_chest",
+      "minecraft:weathered_copper_chest",
+      "minecraft:oxidized_copper_chest",
+      "minecraft:waxed_copper_chest",
+      "minecraft:waxed_exposed_copper_chest",
+      "minecraft:waxed_weathered_copper_chest",
+      "minecraft:waxed_oxidized_copper_chest"
+    ]
+  },
   "jungle_logs": {
     "values": [
       "minecraft:jungle_log",
       "minecraft:jungle_wood",
       "minecraft:stripped_jungle_log",
       "minecraft:stripped_jungle_wood"
+    ]
+  },
+  "knocks_back_players_even_with_zero_damage": {
+    "values": [
+      "minecraft:snowball"
     ]
   },
   "lanterns": {
@@ -1630,6 +1654,11 @@
       "minecraft:wheat"
     ]
   },
+  "sheep_wool_dyes": {
+    "values": [
+      "#minecraft:dyes"
+    ]
+  },
   "shovels": {
     "values": [
       "minecraft:diamond_shovel",
@@ -1730,6 +1759,9 @@
       "minecraft:blackstone_slab",
       "minecraft:polished_blackstone_slab",
       "minecraft:polished_blackstone_brick_slab",
+      "minecraft:calcite_slab",
+      "minecraft:polished_calcite_slab",
+      "minecraft:polished_calcite_brick_slab",
       "minecraft:cut_copper_slab",
       "minecraft:exposed_cut_copper_slab",
       "minecraft:weathered_cut_copper_slab",
@@ -1754,6 +1786,8 @@
       "minecraft:sulfur_slab",
       "minecraft:polished_sulfur_slab",
       "minecraft:sulfur_brick_slab",
+      "minecraft:packed_ice_brick_slab",
+      "minecraft:snow_brick_slab",
       "#minecraft:wool_slabs",
       "#minecraft:concrete_slabs"
     ]
@@ -1870,6 +1904,11 @@
       "minecraft:sulfur_stairs",
       "minecraft:polished_sulfur_stairs",
       "minecraft:sulfur_brick_stairs",
+      "minecraft:packed_ice_brick_stairs",
+      "minecraft:snow_brick_stairs",
+      "minecraft:calcite_stairs",
+      "minecraft:polished_calcite_stairs",
+      "minecraft:polished_calcite_brick_stairs",
       "#minecraft:wool_stairs",
       "#minecraft:concrete_stairs"
     ]
@@ -1921,6 +1960,11 @@
       "#minecraft:bamboo_blocks"
     ]
   },
+  "sulfur_cube_archetype/cold": {
+    "values": [
+      "minecraft:blue_ice"
+    ]
+  },
   "sulfur_cube_archetype/explosive": {
     "values": [
       "minecraft:tnt"
@@ -1957,9 +2001,11 @@
   },
   "sulfur_cube_archetype/fast_sliding": {
     "values": [
-      "minecraft:blue_ice",
       "minecraft:packed_ice",
-      "minecraft:snow_block"
+      "minecraft:packed_ice_bricks",
+      "minecraft:chiseled_packed_ice",
+      "minecraft:snow_block",
+      "minecraft:snow_bricks"
     ]
   },
   "sulfur_cube_archetype/high_resistance": {
@@ -2001,7 +2047,6 @@
       "minecraft:basalt",
       "minecraft:blackstone",
       "minecraft:bricks",
-      "minecraft:calcite",
       "minecraft:chiseled_cinnabar",
       "minecraft:chiseled_deepslate",
       "minecraft:chiseled_nether_bricks",
@@ -2089,7 +2134,12 @@
       "#minecraft:diamond_ores",
       "#minecraft:emerald_ores",
       "#minecraft:terracotta",
-      "#minecraft:glazed_terracotta"
+      "#minecraft:glazed_terracotta",
+      "minecraft:calcite",
+      "minecraft:calcite_pillar",
+      "minecraft:polished_calcite",
+      "minecraft:polished_calcite_bricks",
+      "minecraft:chiseled_soulshale"
     ]
   },
   "sulfur_cube_archetype/slow_flat": {
@@ -2171,7 +2221,8 @@
       "#minecraft:sulfur_cube_archetype/high_resistance",
       "#minecraft:sulfur_cube_archetype/explosive",
       "#minecraft:sulfur_cube_archetype/hot",
-      "#minecraft:sulfur_cube_archetype/slow_bouncy"
+      "#minecraft:sulfur_cube_archetype/slow_bouncy",
+      "#minecraft:sulfur_cube_archetype/cold"
     ]
   },
   "swords": {
@@ -2299,7 +2350,12 @@
       "minecraft:cinnabar_brick_wall",
       "minecraft:sulfur_wall",
       "minecraft:polished_sulfur_wall",
-      "minecraft:sulfur_brick_wall"
+      "minecraft:sulfur_brick_wall",
+      "minecraft:packed_ice_brick_wall",
+      "minecraft:snow_brick_wall",
+      "minecraft:calcite_wall",
+      "minecraft:polished_calcite_wall",
+      "minecraft:polished_calcite_brick_wall"
     ]
   },
   "warped_stems": {

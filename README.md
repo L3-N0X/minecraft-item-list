@@ -87,6 +87,20 @@ To build for production:
 bun build
 ```
 
+### Render item sprites
+
+Item sprites in `public/items` (GUI shading) and `public/items_no_shadow` (flat, used for the color script below) are rendered with [block-model-renderer](https://github.com/ewanhowell5195/block-model-renderer) at 128×128 from the official client jar. Always use it for new blocks/items so new sprites match the existing ones pixel for pixel — don't hand-roll a renderer or upscale wiki icons.
+
+```bash
+git clone https://github.com/ewanhowell5195/block-model-renderer ~/coding/typescript/block-model-renderer
+(cd ~/coding/typescript/block-model-renderer && npm install)
+
+# render specific items (or --all) for a version; uses node because of native gl bindings
+node scripts/render-item-sprites.mjs --version=26.4 brittle_ice icicle
+```
+
+Set `BMR_PATH` if the renderer is cloned elsewhere. Biome (`public/biomes`) and mob (`public/entities`) icons are the 16×16 `BiomeSprite …png` / `EntitySprite …png` files from minecraft.wiki.
+
 ### Generate dominant texture colors
 
 To populate `mostDominantColor` for every item in `public/data/items.json` using CIELAB conversion and K-Means clustering:
